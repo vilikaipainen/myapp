@@ -1,17 +1,16 @@
 {
-    "projects": {
-        "store": {
-            "rootDirectory": "store/merkkikauppa-main",
-            "framework": null,
-            "buildCommand": "",
-            "outputDirectory": "."
-        },
-        "timer": {
-            "rootDirectory": "timer/timer-app-main",
-            "framework": null,
-            "buildCommand": "",
-            "outputDirectory": "."
-        }
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/timer/timer-app-main/index.html"
+    },
+    {
+      "source": "/timer",
+      "destination": "/timer/timer-app-main/index.html"
+    },
+    {
+      "source": "/store",
+      "destination": "/store/merkkikauppa-main/index.html"
     }
+  ]
 }
-

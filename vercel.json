@@ -1,0 +1,16 @@
+{
+    "rewrites": [
+        {
+            "source": "/",
+            "destination": "/timer/index.html"
+        },
+        {
+            "source": "/timer",
+            "destination": "/timer/index.html"
+        },
+        {
+            "source": "/store",
+            "destination": "/store/index.html"
+        }
+    ]
+}

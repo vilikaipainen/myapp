@@ -1,16 +1,17 @@
 {
-    "rewrites": [
-        {
-            "source": "/",
-            "destination": "/timer/index.html"
+    "projects": {
+        "store": {
+            "rootDirectory": "store/merkkikauppa-main",
+            "framework": null,
+            "buildCommand": "",
+            "outputDirectory": "."
         },
-        {
-            "source": "/timer",
-            "destination": "/timer/index.html"
-        },
-        {
-            "source": "/store",
-            "destination": "/store/index.html"
+        "timer": {
+            "rootDirectory": "timer/timer-app-main",
+            "framework": null,
+            "buildCommand": "",
+            "outputDirectory": "."
         }
-    ]
+    }
 }
+
